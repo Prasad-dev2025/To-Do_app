@@ -1,0 +1,141 @@
+{
+  "user": [
+    {
+      "id": "6066",
+      "username": "prasad",
+      "email": "prasadpradhan767@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "986a",
+      "username": "Rahul",
+      "email": "rahulpradhan767@gmail.com",
+      "password": "rkss"
+    },
+    {
+      "id": "0ca1",
+      "username": "vinay",
+      "email": "majjivinay45@gmail.com",
+      "password": "mmvvyy"
+    },
+    {
+      "id": "aed3",
+      "username": "vamsi",
+      "email": "vamsikrishna1@gmail.com",
+      "password": "kkkskorjrj"
+    },
+    {
+      "id": "fe33",
+      "username": "kishore",
+      "email": "kishore91@gmail.com",
+      "password": "kkks"
+    },
+    {
+      "id": "b186",
+      "username": "bhanu",
+      "email": "bhanuswain34@gmail.com",
+      "password": "4646466"
+    },
+    {
+      "id": "d9fc",
+      "username": "mounika",
+      "email": "mounikamanepalli45@gmail.com",
+      "password": "dddjsksll"
+    },
+    {
+      "id": "f970",
+      "username": "sam",
+      "email": "samuelwill1@gmail.com",
+      "password": "samsam"
+    },
+    {
+      "id": "6717",
+      "username": "issac",
+      "email": "issacnewton@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "ca8a",
+      "username": "naresh",
+      "email": "nareshnani@gmail.com",
+      "password": "1212"
+    },
+    {
+      "id": "5550",
+      "username": "vicky",
+      "email": "vickysingh@gmail.com",
+      "password": "6666"
+    },
+    {
+      "id": "7dc0",
+      "username": "jaya",
+      "email": "jayasree@gmail.com",
+      "password": "2323"
+    }
+  ],
+  "task": [
+    {
+      "id": "32ca",
+      "Todo": "learn jdbc connectivity",
+      "isComplete": false,
+      "date": "3/14/2026, 6:41:32 PM",
+      "userId": "f970"
+    },
+    {
+      "id": "1f35",
+      "Todo": "learn mongoDB",
+      "isComplete": false,
+      "date": "3/15/2026, 7:13:55 PM",
+      "userId": "f970"
+    },
+    {
+      "id": "bc3a",
+      "Todo": "do walking everyday",
+      "isComplete": false,
+      "date": "3/15/2026, 7:16:10 PM",
+      "userId": "f970"
+    },
+    {
+      "id": "5f27",
+      "Todo": "eat healthly",
+      "isComplete": false,
+      "date": "3/15/2026, 7:16:27 PM",
+      "userId": "f970"
+    },
+    {
+      "id": "301a",
+      "Todo": "cycling with friends",
+      "isComplete": false,
+      "date": "3/15/2026, 7:21:00 PM",
+      "userId": "f970"
+    },
+    {
+      "id": "2837",
+      "Todo": "hi",
+      "isComplete": true,
+      "date": "3/21/2026, 10:03:55 PM",
+      "userId": "fe33"
+    },
+    {
+      "id": "ac54",
+      "Todo": "hi",
+      "isComplete": false,
+      "date": "3/21/2026, 10:03:56 PM",
+      "userId": "fe33"
+    },
+    {
+      "id": "c3e4",
+      "Todo": "wek",
+      "isComplete": false,
+      "date": "3/21/2026, 10:03:59 PM",
+      "userId": "fe33"
+    },
+    {
+      "id": "8374",
+      "Todo": "learn jdbc",
+      "isComplete": true,
+      "date": "3/22/2026, 4:36:31 PM",
+      "userId": "6066"
+    }
+  ]
+}

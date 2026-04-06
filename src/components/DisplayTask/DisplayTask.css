@@ -1,0 +1,17 @@
+.display{
+    margin: 10px;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.display-container{
+  border: 1px solid #ddd;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 10px 30px;
+    background-color: beige;
+}
